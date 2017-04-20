@@ -10,3 +10,6 @@ Prep Resources
 * [Go Web Developement](https://www.lynda.com/Go-tutorials/Go-Web-Development/516402-2.html?srchtrk=index%3a2%0alinktypeid%3a2%0aq%3agolang%0apage%3a1%0as%3arelevance%0asa%3atrue%0aproducttypeid%3a2#tab)
 * [Go Advanced Tasks](https://www.lynda.com/Go-tutorials/Code-Clinic-Go/439416-2.html?srchtrk=index%3a6%0alinktypeid%3a2%0aq%3agolang%0apage%3a1%0as%3arelevance%0asa%3atrue%0aproducttypeid%3a2)
 * [Go Up And Running](https://www.lynda.com/Go-tutorials/Up-Running-Go/412378-2.html?srchtrk=index%3a6%0alinktypeid%3a2%0aq%3agolang%0apage%3a2%0as%3arelevance%0asa%3atrue%0aproducttypeid%3a2)
+
+#Python
+* [Python Advanced](https://www.lynda.com/Python-tutorials/Code-Clinic-Python/163752-2.html)
