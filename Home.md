@@ -4,8 +4,8 @@ Prep Resources
 * [Basics](https://www.lynda.com/Windows-Server-tutorials/Foundations-Networking-Networking-Basics/408231-2.html)
 * [Packet Delivery](https://www.lynda.com/iP-tutorials/Exploring-Packet-Delivery-Process/184146-2.html)
 * [Subnetting](https://www.lynda.com/iP-tutorials/Everything-You-Need-Know-about-Subnetting/184143-2.html)
-
-*[Linux Network Config](https://www.lynda.com/Linux-tutorials/Linux-Network-Configuration/530434-2.html)
+* [CompTIA A+ (220-901) Cert Prep: 5 Networking](https://www.lynda.com/IT-Help-Desk-tutorials/TCP-UDP-ICMP/497305/507988-4.html)
+* [Linux Network Config](https://www.lynda.com/Linux-tutorials/Linux-Network-Configuration/530434-2.html)
 
 #Golang
 * [Go Web Developement](https://www.lynda.com/Go-tutorials/Go-Web-Development/516402-2.html?srchtrk=index%3a2%0alinktypeid%3a2%0aq%3agolang%0apage%3a1%0as%3arelevance%0asa%3atrue%0aproducttypeid%3a2#tab)
