@@ -18,5 +18,5 @@ Prep Resources
 * [Python Advanced](https://www.lynda.com/Python-tutorials/Code-Clinic-Python/163752-2.html)
 
 # Other
-* [API development] (https://www.udacity.com/course/designing-restful-apis--ud388)
-* [SW architecture] (https://www.udacity.com/course/software-architecture-design--ud821)
+* [API development](https://www.udacity.com/course/designing-restful-apis--ud388)
+* [SW architecture](https://www.udacity.com/course/software-architecture-design--ud821)
