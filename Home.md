@@ -16,6 +16,7 @@ Prep Resources
 
 # Python
 * [Python Advanced](https://www.lynda.com/Python-tutorials/Code-Clinic-Python/163752-2.html)
+* [Very good basic refresher](https://www.codementor.io/sheena/essential-python-interview-questions-du107ozr6)
 
 # Other
 * [API development](https://www.udacity.com/course/designing-restful-apis--ud388)
